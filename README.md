@@ -1,185 +1,233 @@
-# 📊 Advertising Budget and Sales Prediction Using Linear Regression
+# 🤖 Machine Learning Algorithms – Python Projects
 
-## 📌 Project Overview
+Welcome to my **Machine Learning Algorithms Repository**! This repository contains practical Machine Learning projects developed using Python and Scikit-learn.
 
-This project uses **Multiple Linear Regression**, a supervised machine learning algorithm, to predict product sales based on advertising budgets spent on three different platforms: TV, Radio, and Newspaper.
+The main objective of this repository is to learn, implement, and understand different Machine Learning algorithms through practical projects and real-world examples.
 
-The model learns the relationship between advertising expenditure and sales using historical data and predicts sales for new advertising budgets.
+## 👨‍💻 About This Repository
 
-## 🎯 Project Objective
+This repository includes Machine Learning projects covering:
 
-- Understand the relationship between advertising budgets and sales.
-- Build a Multiple Linear Regression model.
-- Predict sales using TV, Radio, and Newspaper advertising budgets.
-- Evaluate model performance using RMSE and R² Score.
-- Visualize actual vs predicted sales.
+- Supervised Learning
+- Regression Algorithms
+- Model Training and Testing
+- Model Evaluation
+- Data Prediction
+- Data Visualization
 
-## 🛠️ Technologies Used
+## 🛠️ Technologies & Libraries
 
+**Programming Language**
 - Python
+
+**Libraries**
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+
+**Development Tools**
 - Google Colab
-- Machine Learning
-- Multiple Linear Regression
+- Jupyter Notebook
+- GitHub
 
-## 📚 Libraries Used
+---
 
-| Library | Purpose |
-|---|---|
-| Pandas | Data loading and manipulation |
-| NumPy | Numerical calculations |
-| Matplotlib | Data visualization |
-| Scikit-learn | Model training and evaluation |
+# 📂 Machine Learning Projects
 
-## 📂 Dataset Information
+## 1. 📊 Advertising Budget and Sales Prediction
 
-**Dataset Name:** `advertising_sales.csv`
+<badge>Multiple Linear Regression</badge>
 
-The dataset contains **30 records and 4 columns**.
+**Notebook:** `Advertising_BudgetLinearRegression.ipynb`
 
-| Column | Description |
+### Project Overview
+
+This project uses Multiple Linear Regression to predict product sales based on advertising budgets spent on three different platforms: TV, Radio, and Newspaper.
+
+### Dataset Features
+
+| Feature | Description |
 |---|---|
 | TV | TV advertising budget |
 | Radio | Radio advertising budget |
 | Newspaper | Newspaper advertising budget |
-| Sales | Product sales (Target Variable) |
+| Sales | Target variable |
 
-- Total Records: 30
-- Total Columns: 4
-- Missing Values: 0
+**Dataset Size:** 30 Records, 4 Columns.
 
-## ⚙️ Project Workflow
+### Project Workflow
 
-### Step 1: Import Libraries
-Imported Pandas, NumPy, Matplotlib, and Scikit-learn libraries.
+1. Import required libraries.
+2. Load the advertising dataset.
+3. Select independent and dependent variables.
+4. Split data into training and testing sets.
+5. Train the Linear Regression model.
+6. Make sales predictions.
+7. Evaluate model performance.
+8. Predict sales using new data.
+9. Visualize actual vs predicted sales.
 
-### Step 2: Load Dataset
-Loaded the advertising dataset using Pandas.
-
-### Step 3: Define Features and Target
-- Independent Variables (X): TV, Radio, Newspaper
-- Dependent Variable (y): Sales
-
-### Step 4: Split the Dataset
-Used `train_test_split()` to divide the dataset:
-- Training Data: 80%
-- Testing Data: 20%
-- Random State: 0
-
-### Step 5: Train the Model
-Created and trained the Multiple Linear Regression model using `LinearRegression()`.
-
-### Step 6: Make Predictions
-Used the trained model to predict sales on the testing dataset.
-
-### Step 7: Model Evaluation
-Evaluated model performance using:
-- RMSE (Root Mean Squared Error)
-- R² Score (Coefficient of Determination)
-
-### Step 8: Predict New Sales
-Provided new advertising budgets to predict sales.
-
-### Step 9: Data Visualization
-Created an Actual vs Predicted Sales scatter plot using Matplotlib.
-
-## 📈 Model Performance
-
-The model achieved the following results:
+### Model Performance
 
 | Evaluation Metric | Result |
 |---|---:|
 | RMSE | 0.6386 |
 | R² Score | 0.9939 |
-| R² Score (%) | 99.39% |
+| Accuracy (R² interpretation) | 99.39% |
 
-**Model Interpretation:**
+### Sample Prediction
 
-- RMSE of 0.6386 indicates a relatively low prediction error.
-- R² Score of 99.39% indicates that the model explains approximately 99.39% of the variation in the test-set sales values.
+**Input:**
+- TV: 200
+- Radio: 50
+- Newspaper: 40
 
-*Note: Results are based on the current dataset and train-test split.*
+**Predicted Sales:** 21.66
 
-## 🔮 Sample Prediction
+---
 
-**Input Advertising Budget:**
+## 2. 🏠 House Price Prediction System
 
-| Advertising Platform | Budget |
-|---|---:|
-| TV | 200 |
-| Radio | 50 |
-| Newspaper | 40 |
+<badge>Multiple Linear Regression</badge>
 
-**Predicted Sales: 21.66**
+**Notebook:** `I_O_HousePricePrediction.ipynb`
 
-## 📊 Visualization
+### Project Overview
 
-The project includes an Actual vs Predicted Sales graph.
+This project uses Multiple Linear Regression to predict house prices based on important property features.
 
-The visualization compares actual sales values with predicted sales values to understand model performance.
+The model takes three inputs from the user:
 
-## 💻 How to Run This Project
+- House Size
+- Number of Bedrooms
+- Number of Bathrooms
 
-### 1. Clone the Repository
+Based on these inputs, the trained Machine Learning model predicts the estimated house price.
 
-```bash
-git clone https://github.com/mridulthakur2005/Machine_Learning_Algorithms.git
+### Dataset Information
+
+**Dataset Name:** `house_price.csv`
+
+| Column | Description |
+|---|---|
+| Size | House size |
+| Bedrooms | Number of bedrooms |
+| Bathrooms | Number of bathrooms |
+| Price | House price (Target Variable) |
+
+### Project Workflow
+
+1. Import required Python libraries.
+2. Load the house price dataset using Pandas.
+3. Select features and target variables.
+4. Split the dataset into training and testing sets (80:20).
+5. Train the Multiple Linear Regression model.
+6. Evaluate the model using R² Score and RMSE.
+7. Take house details as input from the user.
+8. Predict the house price using the trained model.
+
+### User Input Example
+
+```text
+Enter House Size: 1500
+Enter Number of Bedrooms: 3
+Enter Number of Bathrooms: 2
 ```
 
-### 2. Open Project Folder
+### Prediction Output
 
-```bash
-cd Machine_Learning_Algorithms
+```text
+Predicted House Price: ₹ [Model Prediction]
 ```
 
-### 3. Install Required Libraries
+*Note: The actual predicted price depends on the dataset and trained model. Model evaluation results will be added after running the notebook.*
 
-```bash
-pip install pandas numpy matplotlib scikit-learn
-```
+### Model Evaluation
 
-### 4. Add Dataset
+The project uses:
 
-Make sure `advertising_sales.csv` is available in the project folder.
+- **R² Score:** Measures how well the model explains variations in house prices.
+- **RMSE:** Measures the average magnitude of prediction errors.
 
-### 5. Run the Notebook
+---
 
-Open `Advertising_BudgetLinearRegression.ipynb` in Jupyter Notebook or Google Colab and execute all cells.
-
-## 📁 Project Structure
+## 📁 Repository Structure
 
 ```text
 Machine_Learning_Algorithms/
 │
 ├── Advertising_BudgetLinearRegression.ipynb
+│
+├── I_O_HousePricePrediction.ipynb
+│
 ├── advertising_sales.csv
+│
+├── house_price.csv
+│
 └── README.md
 ```
 
-## 🧠 Machine Learning Algorithm
+*Make sure both CSV datasets are uploaded to the repository if you want others to run the notebooks directly.*
 
-**Multiple Linear Regression**
+## ⚙️ How to Run Projects
 
-Multiple Linear Regression is a supervised machine learning algorithm used to predict a dependent variable using two or more independent variables.
+### Step 1: Clone Repository
 
-In this project, the algorithm predicts product sales based on TV, Radio, and Newspaper advertising budgets.
+```bash
+git clone https://github.com/mridulthakur2005/Machine_Learning_Algorithms.git
+```
 
-## 🚀 Future Improvements
+### Step 2: Open Project Folder
 
-- Use a larger dataset.
-- Add user input functionality for sales prediction.
-- Compare different regression algorithms.
-- Develop an interactive sales prediction dashboard.
+```bash
+cd Machine_Learning_Algorithms
+```
 
-## 👨‍💻 Author
+### Step 3: Install Required Libraries
+
+```bash
+pip install pandas numpy matplotlib scikit-learn
+```
+
+### Step 4: Run Notebooks
+
+Open the required `.ipynb` notebook using Google Colab or Jupyter Notebook.
+
+Make sure the corresponding CSV dataset is available before executing the notebook.
+
+## 🧠 Key Learning Outcomes
+
+Through these projects, I have learned:
+
+- Data loading and preprocessing using Pandas.
+- Feature selection and target selection.
+- Training and testing machine learning models.
+- Implementing Multiple Linear Regression.
+- Evaluating models using RMSE and R² Score.
+- Making predictions using new user inputs.
+- Visualizing machine learning results.
+
+## 🚀 Future Goals
+
+- Implement more Machine Learning algorithms.
+- Explore Classification and Clustering.
+- Work with real-world datasets.
+- Build interactive Machine Learning applications.
+- Develop AI and ML-based projects.
+
+## 👨‍💻 About Me
 
 **Mridul Thakur**
 
 Aspiring AI & ML Engineer | Python Developer | Data Analytics Enthusiast
 
-GitHub: https://github.com/mridulthakur2005
+I am passionate about Python programming, Machine Learning, Artificial Intelligence, and Data Analytics. I enjoy learning new technologies and building practical projects to improve my technical skills.
+
+**GitHub:** https://github.com/mridulthakur2005
 
 ---
 
-⭐ If you find this project useful, consider giving this repository a star!
+⭐ If you find my projects useful, don't forget to give this repository a star!
 
 **Thank You for Visiting My Repository!**
