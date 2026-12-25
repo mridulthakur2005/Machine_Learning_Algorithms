@@ -129,7 +129,7 @@ The graph helps compare actual sales values with the sales values predicted by t
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/Sales-Prediction.git
+git clone https://github.com/mridulthakur2005/Sales-Prediction.git
 ```
 
 ### 2. Open the Project Folder
